@@ -9,7 +9,7 @@ payload:
   - '+.okx-dns1.com'
   - '+.okx-dns2.com'
   # Kraken
-  - '+.kraken.com'
+  #- '+.kraken.com'
   # Binance
   - '+.binance.com'
   - '+.binance.cloud'
